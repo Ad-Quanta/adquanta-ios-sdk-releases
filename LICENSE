@@ -1,0 +1,14 @@
+Copyright (c) 2026 AdQuanta
+
+All rights reserved.
+
+This software and associated documentation files are proprietary to AdQuanta.
+Unauthorized copying, modification, distribution, or use of this software, in
+whole or in part, via any medium, is strictly prohibited without prior written
+permission from AdQuanta.
+
+This SDK routes and forwards ad requests to third-party mediation and channel
+SDKs. Integrators remain responsible for complying with those vendors' terms of
+service, privacy requirements, and platform policies.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
