@@ -24,7 +24,7 @@ Pod::Spec.new do |s|
   s.author           = { 'AdQuanta' => 'support@adquanta.com' }
   s.source           = {
     :http   => 'https://github.com/Ad-Quanta/adquanta-ios-sdk-releases/releases/download/0.0.6/AdQuantaAdsSDK-0.0.6-Core-XCFramework.zip',
-    :sha256 => '5ef325590b8f77f321043e1c2b63930d4ea307a4d810a278e07b8edf753e3598'
+    :sha256 => '85f5a256fefc9bd6d27d3099dd48d140ec19f49ba2382516ef70ceb2c6dd41da'
   }
 
   s.platform         = :ios, '13.0'
@@ -37,7 +37,7 @@ Pod::Spec.new do |s|
   s.default_subspecs = 'Core'
 
   s.subspec 'Core' do |core|
-    core.vendored_frameworks = 'adquanta_ads_sdk.xcframework'
+    core.vendored_frameworks = 'AdQuantaAdsSDK.xcframework'
     core.frameworks = 'Foundation', 'UIKit'
     core.libraries  = 'sqlite3'
     core.dependency 'TradPlusAdSDK', '15.12.1'
