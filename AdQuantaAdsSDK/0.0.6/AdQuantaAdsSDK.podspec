@@ -24,7 +24,7 @@ Pod::Spec.new do |s|
   s.author           = { 'AdQuanta' => 'support@adquanta.com' }
   s.source           = {
     :http   => 'https://github.com/Ad-Quanta/adquanta-ios-sdk-releases/releases/download/0.0.6/AdQuantaAdsSDK-0.0.6-Core-XCFramework.zip',
-    :sha256 => '85f5a256fefc9bd6d27d3099dd48d140ec19f49ba2382516ef70ceb2c6dd41da'
+    :sha256 => '5d404923964870673af28a9e8236421f954c2cb257ddfd640f7b8f3216f196e8'
   }
 
   s.platform         = :ios, '13.0'
